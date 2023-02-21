@@ -1,0 +1,13 @@
+
+// make layout responsive⭐️
+// make layout for mobile ⭐️
+// make animal gifs for background ⭐️
+// add more dates⭐️
+// check problem with loading things ⭐️
+// add dates to timeline ⭐️
+// timeline: FUTURE/NOW ⭐️
+// bounce x/y coords so stay within page of 100px border top and bottom and 50px border of side 
+//
+
+  
+  
