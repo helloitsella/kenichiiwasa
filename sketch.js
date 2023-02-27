@@ -422,6 +422,7 @@ function theTimeline() {
       rect(k.x, k.y, kw, kh);
     } else if (k.type === "year") {
       fill(50);
+      textFont("Major Mono Display");
       textAlign(LEFT);
       textSize(txtSize);
       text(k.write, k.x, k.y);
