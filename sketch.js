@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2022.02,
+let yrs = [{year: 2022.01,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.cafeoto.co.uk/events/exotic-sin/"},{year: 2022.02,
            x: 0,
            y: 0,
            type: "performance",
