@@ -15,11 +15,7 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2023.09, 
-           x: 0,
-           y: 0,
-           type: "music-video",
-           url: "https://ella.zone"},{year: 2020.03, 
+let yrs = [{year: 2020.03, 
             x: 0, 
             y: 0, 
             type: "performance", 
