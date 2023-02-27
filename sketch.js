@@ -15,7 +15,12 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2023.09,
+let yrs = [{year: 2022.09,
+            x: 0,
+            y: 0,
+            type: "performance",
+            url: "https://www.blankforms.org/events/exotic-sin-and-anja-lauvdal-nate-wooley-duo"},
+           {year: 2023.09,
            x: 0,
            y: 0,
            type: "music-video",
