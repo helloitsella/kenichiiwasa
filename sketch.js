@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2022.09,
+let yrs = [{year: 2022.03,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://earthackney.co.uk/events/beatrice-dillon-kuljit-bhamra-01-09-2022/"},{year: 2022.09,
            x: 0,
            y: 0,
            type: "performance",
