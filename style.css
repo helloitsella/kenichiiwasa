@@ -9,7 +9,7 @@ cursor: crosshair;
 #mobile {
   position: fixed;
    padding-top: 10px;
-  font-family: sans-serif;
+  font-family: 'Major Mono Display', monospace;
   display: none;
 }
 
@@ -25,7 +25,7 @@ cursor: crosshair;
   bottom: 10px;
   left: 10px;
   display: none;
-  font-family: sans-serif;
+  font-family: 'Major Mono Display', monospace;
   font-size: large;
 
 }
