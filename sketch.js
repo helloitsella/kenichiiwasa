@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2022.01,
+let yrs = [{year: 2021.09,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.instagram.com/p/CTfFjDqjjNw/"},{year: 2022.01,
            x: 0,
            y: 0,
            type: "performance",
