@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2019.10,
+let yrs = [{year: 2018.11,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.youtube.com/watch?v=wAvX3QKe1Lg&ab_channel=ArtontheUnderground"},{year: 2019.10,
            x: 0,
            y: 0,
            type: "performance",
