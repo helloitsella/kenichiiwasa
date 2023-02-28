@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2019.03,
+let yrs = [{year: 2019.06,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.somersethouse.org.uk/whats-on/get-up-stand-up-now/get-up-stand-up-now-x-somerset-house-studios/dreaming-diasporas"},{year: 2019.03,
            x: 0,
            y: 0,
            type: "performance",
