@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2021.09,
+let yrs = [{year: 2019.11,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.facebook.com/events/set/club-mutante-w-sense-fracture-maxwell-sterling-kenichi-iwasa/2771692499515686/"},{year: 2021.09,
            x: 0,
            y: 0,
            type: "performance",
