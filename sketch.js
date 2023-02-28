@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2018.09,
+let yrs = [{year: 2019.09,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://designmuseum.org/whats-on/talks-courses-and-workshops-not-in-use-2/linder-another-music-in-a-different-arcadia#"},{year: 2018.09,
            x: 0,
            y: 0,
            type: "performance",
