@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2019.06,
+let yrs = [{year: 2020.03,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.youtube.com/watch?v=bXQttusDQr0&ab_channel=DaisyDickinson"},{year: 2019.06,
            x: 0,
            y: 0,
            type: "performance",
