@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2019.11,
+let yrs = [{year: 2019.10,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://www.ursss.com/2019/10/maxwell-sterling-kenichi-iwasa/"},{year: 2019.11,
            x: 0,
            y: 0,
            type: "performance",
