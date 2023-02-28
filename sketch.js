@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2018.11,
+let yrs = [{year: 2018.06,
+           x: 0,
+           y: 0,
+           type: "performance",
+           url: "https://nottinghamcontemporary.org/record/relativity-suite-a-live-music-event-inspired-by-moki-and-don-cherry/"},{year: 2018.11,
            x: 0,
            y: 0,
            type: "performance",
