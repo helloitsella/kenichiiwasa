@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2022.09,
+let yrs = [{year: 2021.02,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://luttolento.bandcamp.com/album/legendo"},{year: 2022.09,
           x: 0,
           y: 0,
           type: "music",
