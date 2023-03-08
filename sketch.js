@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2020.12,
+let yrs = [{year: 2021.10,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://davidornettecherry.bandcamp.com/track/cosmic-nomad"},{year: 2020.12,
           x: 0,
           y: 0,
           type: "music",
