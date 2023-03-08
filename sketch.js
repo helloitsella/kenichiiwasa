@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2018,
+let yrs = [{year: 2023.02,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://alexandertucker.bandcamp.com/album/alexander-tucker-keith-collins-fifth-continent"},{year: 2018,
           x: 0,
           y: 0,
           type: "year",
