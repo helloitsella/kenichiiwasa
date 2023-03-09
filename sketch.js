@@ -15,7 +15,12 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2017.04,
+let yrs = [{year: 2017.08,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://richardfearless.bandcamp.com/album/night-blind"},
+          {year: 2017.04,
           x: 0,
           y: 0,
           type: "performance",
