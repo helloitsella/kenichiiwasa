@@ -16,6 +16,11 @@ let pageLength = 5000;
 let txtSize = 20;
 
 let yrs = [
+          {year: 2010.08,
+          x: 0,
+          y: 0,
+          type: "music-video",
+          url: "https://vimeo.com/29438043"},
           {year: 2014.08,
           x: 0,
           y: 0,
