@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2002.08,
+let yrs = [{year: 2004.09,
+          x: 0,
+          y: 0,
+          type: "music-video",
+          url: "https://vimeo.com/34195624"},{year: 2002.08,
           x: 0,
           y: 0,
           type: "music-video",
