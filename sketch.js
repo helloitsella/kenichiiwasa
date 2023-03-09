@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2012.01,
+let yrs = [{year: 2013.09,
+          x: 0,
+          y: 0,
+          type: "performance",
+          url: "https://thequietus.com/articles/13400-xaviers-saint-nicholas-newcastle-wire-tour"},{year: 2012.01,
           x: 0,
           y: 0,
           type: "music-video",
