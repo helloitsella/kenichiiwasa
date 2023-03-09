@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2022.04,
+let yrs = [{year: 2010.05,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://www.discogs.com/release/3084851-Chrome-Hoof-Crush-Depth"},{year: 2022.04,
           x: 0,
           y: 0,
           type: "music",
