@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2014.06,
+let yrs = [{year: 2013.10,
+          x: 0,
+          y: 0,
+          type: "music-video",
+          url: "https://www.discogs.com/release/8113432-Tim-Burgess-Dan-Tombs-The-Stimulus-Package-Videos-for-Oh-No-I-Love-You-by-Dan-Tombs-"},{year: 2014.06,
           x: 0,
           y: 0,
           type: "music-video",
