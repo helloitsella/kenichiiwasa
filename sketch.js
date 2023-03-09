@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2020.10,
+let yrs = [{year: 2022.04,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://groupa.bandcamp.com/album/va-no-recording-ii"},{year: 2020.10,
           x: 0,
           y: 0,
           type: "music",
