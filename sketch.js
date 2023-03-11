@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2013.09,
+let yrs = [{year: 2023.01,
+          x: 0,
+          y: 0,
+          type: "future",
+          url: "https://www.terraformafestival.com/program/"},{year: 2013.09,
           x: 0,
           y: 0,
           type: "performance",
