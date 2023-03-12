@@ -19,7 +19,7 @@ let yrs = [
           {year: 2023.05,
           x: 0,
           y: 0,
-          type: "performance",
+          type: "future",
           url: "https://www.instagram.com/p/CnUr0c3JmcE/"},{year: 2023.03,
           x: 0,
           y: 0,
