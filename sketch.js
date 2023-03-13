@@ -300,7 +300,7 @@ let yrs = [
   },
   {
     year: 2021.04,
-    url: "https://www.youtube.com/watch?v=OSZbGE0fv4c&ab_channel=AD93",
+    url: "https://thevinylfactory.com/news/maxwell-sterling-turn-of-phrase-vinyl/",
     x: 0,
     y: 0,
     type: "music",
