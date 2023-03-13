@@ -115,7 +115,7 @@ let yrs = [
           x: 0,
           y: 0,
           type: "music",
-          url: "https://groupa.bandcamp.com/album/va-no-recording-ii"},{year: 2021.10,
+          url: "https://groupa.bandcamp.com/track/kenichi-iwasa-xallab-2"},{year: 2021.10,
           x: 0,
           y: 0,
           type: "music",
