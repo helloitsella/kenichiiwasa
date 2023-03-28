@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2021.10,
+let yrs = [{year: 2011.03,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://www.discogs.com/release/5709163-Masters-Acid-Witch-Mountain"},{year: 2021.10,
           x: 0,
           y: 0,
           type: "music",
