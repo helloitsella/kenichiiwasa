@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [
+let yrs = [{year: 2021.10,
+          x: 0,
+          y: 0,
+          type: "music",
+          url: "https://www.discogs.com/release/21101395-Vanishing-Twin-Ookii-Gekkou"},
           {year: 2023.05,
           x: 0,
           y: 0,
