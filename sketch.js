@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2011.03,
+let yrs = [{year: 2023.04,
+          x: 0,
+          y: 0,
+          type: "performance",
+          url: "https://www.bbc.co.uk/programmes/m001kpl9"},{year: 2011.03,
           x: 0,
           y: 0,
           type: "music",
