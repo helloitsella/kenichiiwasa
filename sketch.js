@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2023.03,
+let yrs = [{year: 2023.12,
+          x: 0,
+          y: 0,
+          type: "performance",
+          url: "https://www.ica.art/live/tqs-landscapes"},{year: 2023.03,
           x: 0,
           y: 0,
           type: "performance",
