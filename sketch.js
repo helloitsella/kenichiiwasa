@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2024.012,
+let yrs = [{year: 2023.012,
+          x: 0,
+          y: 0,
+          type: "performance",
+          url: "https://www.cafeoto.co.uk/events/oto-bar-27-december-2023/"},{year: 2024.012,
           x: 0,
           y: 0,
           type: "performance",
