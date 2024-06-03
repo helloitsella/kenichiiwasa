@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2024.04,
+let yrs = [{year: 2023,
+          x: 0,
+          y: 0,
+          type: "year",
+          write: 2023,},{year: 2024.04,
           x: 0,
           y: 0,
           type: "performance",
