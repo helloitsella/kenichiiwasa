@@ -15,7 +15,11 @@ let canvas;
 let pageLength = 5000;
 let txtSize = 20;
 
-let yrs = [{year: 2024.06,
+let yrs = [{year: 2024.07,
+          x: 0,
+          y: 0,
+          type: "performance",
+          url: "https://fb.me/e/2eOsI3xwo"},{year: 2024.06,
           x: 0,
           y: 0,
           type: "performance",
